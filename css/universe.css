@@ -1,0 +1,224 @@
+.solar-system{
+
+    height:600px;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+    background:
+    radial-gradient(circle,#082f49,#020617);
+
+}
+
+
+
+.sun{
+
+    width:140px;
+    height:140px;
+
+    border-radius:50%;
+
+    background:#facc15;
+
+    box-shadow:
+
+    0 0 60px #facc15,
+    0 0 120px #f59e0b;
+
+}
+
+
+
+
+
+.orbit{
+
+    position:absolute;
+
+    width:420px;
+    height:420px;
+
+    border:1px solid rgba(255,255,255,.3);
+
+    border-radius:50%;
+
+    animation:orbit 15s linear infinite;
+
+}
+
+
+
+
+
+.earth-orbit{
+
+    width:100%;
+    height:100%;
+
+    position:relative;
+
+}
+
+
+
+
+.earth-planet{
+
+    position:absolute;
+
+    top:-25px;
+    left:50%;
+
+    width:70px;
+    height:70px;
+
+    border-radius:50%;
+
+    background:url("../assets/images/earth.jpg");
+
+    background-size:cover;
+
+    box-shadow:0 0 30px #38bdf8;
+
+}
+
+
+
+
+@keyframes orbit{
+
+
+from{
+
+transform:rotate(0deg);
+
+}
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+
+
+
+
+.moon-orbit{
+
+    position:absolute;
+
+    width:130px;
+    height:130px;
+
+    border-radius:50%;
+
+    animation:moonMove 5s linear infinite;
+
+}
+
+
+
+.moon{
+
+    width:25px;
+    height:25px;
+
+    border-radius:50%;
+
+    background:#ddd;
+
+}
+
+
+
+@keyframes moonMove{
+
+
+from{
+
+transform:rotate(0deg) translateX(65px);
+
+}
+
+to{
+
+transform:rotate(360deg) translateX(65px);
+
+}
+
+
+}
+
+
+
+
+
+
+
+
+.universe-info{
+
+    padding:80px 8%;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+
+
+
+.universe-card{
+
+
+background:
+
+rgba(255,255,255,.08);
+
+
+padding:35px;
+
+border-radius:20px;
+
+backdrop-filter:blur(15px);
+
+transition:.4s;
+
+
+}
+
+
+
+
+.universe-card:hover{
+
+
+transform:translateY(-15px);
+
+box-shadow:
+0 0 40px rgba(56,189,248,.3);
+
+
+}
+
+
+
+
+.universe-card h2{
+
+color:#38bdf8;
+
+margin-bottom:20px;
+
+}

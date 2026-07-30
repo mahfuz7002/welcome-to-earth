@@ -1,0 +1,132 @@
+.explore-section{
+
+    padding:50px 8%;
+
+}
+
+
+.explore-section h2,
+.facts h2{
+
+    text-align:center;
+    font-family:'Orbitron';
+    font-size:40px;
+    color:#38bdf8;
+    margin-bottom:40px;
+
+}
+
+
+
+
+.card-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+
+
+
+
+.info-card{
+
+
+    padding:30px;
+
+    background:
+    rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.1);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    transition:.4s;
+
+
+}
+
+
+
+
+.info-card:hover{
+
+
+    transform:translateY(-15px);
+
+    box-shadow:
+    0 0 30px rgba(56,189,248,.4);
+
+
+}
+
+
+
+
+.info-card h3{
+
+    color:#38bdf8;
+
+    margin-bottom:15px;
+
+}
+
+
+
+
+
+.facts{
+
+    padding:70px 8%;
+
+}
+
+
+
+
+.facts-grid{
+
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(200px,1fr));
+
+gap:25px;
+
+
+}
+
+
+
+.facts-grid div{
+
+
+text-align:center;
+
+padding:30px;
+
+background:#071b2f;
+
+border-radius:20px;
+
+
+}
+
+
+
+.facts-grid h3{
+
+color:#38bdf8;
+
+font-size:28px;
+
+
+}
